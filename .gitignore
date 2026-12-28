@@ -1,0 +1,6 @@
+# BUTTONBORN local noise — the sheet is the only thing that ships
+dossier.json
+*.tar.gz
+.DS_Store
+node_modules/
+sweep-stamina.log
